@@ -20,12 +20,12 @@ test('owner verse and engine marks stay intact', () => {
 });
 test('release boundary is honest', () => {
   assert.doesNotMatch(html, /1\.6 preview|COMING IN 1\.6|Not published yet|being prepared for release/);
-  assert.match(html, /releases\/download\/v1\.9\.5\/Cadence_1\.9\.5_x64-setup\.exe/);
-  assert.match(html, /Cadence 1\.9\.5 is available for Windows, Linux and Android/);
+  assert.match(html, /releases\/download\/v1\.9\.6\/Cadence_1\.9\.6_x64-setup\.exe/);
+  assert.match(html, /Cadence 1\.9\.6 is available for Windows, Linux and Android/);
   assert.doesNotMatch(html, /GitHub backup works on desktop only/);
-  assert.match(html, /data-download="android"[^>]*href="https:\/\/github\.com\/Insider-Trading\/cadence-site\/releases\/download\/v1\.9\.5\/cadence-v1\.9\.5-android\.apk"/);
-  assert.match(html, /releases\/download\/v1\.9\.5\/SHA256SUMS\.txt/);
-  assert.match(html, /releases\/download\/v1\.9\.5\/SHA256SUMS\.txt/);
+  assert.match(html, /data-download="android"[^>]*href="https:\/\/github\.com\/Insider-Trading\/cadence-site\/releases\/download\/v1\.9\.6\/cadence-v1\.9\.6-android\.apk"/);
+  assert.match(html, /releases\/download\/v1\.9\.6\/SHA256SUMS\.txt/);
+  assert.match(html, /releases\/download\/v1\.9\.6\/SHA256SUMS\.txt/);
   assert.doesNotMatch(html, /releases\/download\/v1\.5\.1\//);
   assert.match(html, /not on Google Play/);
   assert.match(html, /Do not uninstall first/);
