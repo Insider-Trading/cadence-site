@@ -1,47 +1,274 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cadence | Songwriting with rhyme highlighting</title>
-<meta name="theme-color" content="#0b0d10">
-<meta name="description" content="See which words rhyme as you write. Cadence keeps your songs and notes on your device. Write offline for free or sync your work with Google Drive.">
-<meta property="og:type" content="website"><meta property="og:title" content="Cadence | Songwriting with rhyme highlighting"><meta property="og:description" content="Cadence shows your rhymes in color as you write. Keep your songs and notes together on desktop or Android, even offline.">
-<meta property="og:url" content="https://insider-trading.github.io/cadence-site/"><meta property="og:image" content="https://insider-trading.github.io/cadence-site/assets/cadence-1-9-social.png"><meta property="og:image:alt" content="A four-line verse with matching sounds marked in four colors beside the words “See your rhyme schemes.”"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://insider-trading.github.io/cadence-site/"><link rel="icon" href="./assets/icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./styles.css?v=1-7-displays"><link rel="stylesheet" href="./atmosphere.css?v=1-7-displays"><link rel="stylesheet" href="./previews.css?v=1-7-displays"><link rel="stylesheet" href="./demos.css?v=1-8-working"><link rel="stylesheet" href="./rhyme-demo.css?v=1-8"></head><body class="mode-b mode-hybrid"><div class="site-atmosphere" aria-hidden="true"><div class="atmosphere-follow"><div class="atmosphere-field atmosphere-cool"></div><div class="atmosphere-field atmosphere-warm"></div></div></div><a class="skip-link" href="#main">Skip to content</a>
-<div class="wrap"><header class="nav"><a class="brand" href="#main" aria-label="Cadence home"><svg viewBox="0 0 29 32" aria-hidden="true"><path d="M3 12v8" stroke="#3ad8e6" stroke-width="3" stroke-linecap="round"/><path d="M9 8v16" stroke="#ff8a4c" stroke-width="3" stroke-linecap="round"/><path d="M15 3v26" stroke="#ff5d9e" stroke-width="3" stroke-linecap="round"/><path d="M21 8v16" stroke="#b08bff" stroke-width="3" stroke-linecap="round"/><path d="M27 12v8" stroke="#a6e84a" stroke-width="3" stroke-linecap="round"/></svg>cadence</a><nav class="navlinks" id="site-nav" data-nav aria-label="Main navigation"><a href="#product">The app</a><a href="#mobile">Android + desktop</a><a href="#guide">Getting started</a></nav><button type="button" class="menu-button" data-menu aria-expanded="false" aria-controls="site-nav">Menu</button><a class="navcta" href="#downloads">Get Cadence <span aria-hidden="true">↗</span></a></header>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cadence | Songwriting with rhyme highlighting</title>
+<meta name="theme-color" content="#f4efe6">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Cadence shows your rhymes in color as you write. It's free, works offline and can sync with Google Drive.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cadence | Songwriting with rhyme highlighting">
+<meta property="og:description" content="Cadence shows your rhymes in color as you write, and keeps your songs and loose lines in one place. Free on desktop and Android.">
+<meta property="og:url" content="https://insider-trading.github.io/cadence-site/">
+<meta property="og:image" content="https://insider-trading.github.io/cadence-site/assets/cadence-site-social.png">
+<meta property="og:image:alt" content="The words &quot;See your rhyme schemes&quot; beside a four-line verse with its rhymes painted in four colors.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://insider-trading.github.io/cadence-site/">
+<link rel="icon" href="./assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css?v=refresh-4">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+<a class="brand" href="#main" aria-label="Cadence home">
+<svg class="mark-logo" width="20" height="22" viewBox="0 0 29 32" aria-hidden="true"><path d="M3 12v8" stroke="#3ad8e6"/><path d="M9 8v16" stroke="#ff8a4c"/><path d="M15 3v26" stroke="#ff5d9e"/><path d="M21 8v16" stroke="#b08bff"/><path d="M27 12v8" stroke="#a6e84a"/></svg>Cadence</a>
+<button class="menu btn btn-raised" type="button" data-menu aria-controls="site-nav" aria-expanded="false">Menu</button>
+<nav class="nav" id="site-nav" data-nav aria-label="Main">
+<a class="nav-link" href="#features">Features</a>
+<a class="nav-link" href="#new">New in 1.10</a>
+<a class="nav-link" href="#help">Help</a>
+<a class="btn btn-ink nav-download" href="#downloads">Download</a>
+</nav>
+</header>
+
 <main id="main">
-<section class="hero hero-a only-a"><div class="hero-copy"><div class="release-label"><span>1.9.6</span> Sync and cleanup</div><h1>See your<br><em>rhyme schemes.</em></h1><p class="lede">I wanted to see what my rhyme schemes were doing without losing my songs and loose lines across a bunch of apps. So I made Cadence.</p><div class="actions"><a class="primary" href="#downloads">Download Cadence <span aria-hidden="true">↗</span></a><a class="textlink" href="#product">See the editor</a></div><p class="fine">Cadence is free and works offline. There’s no subscription, and no AI writes or reviews your lyrics.</p></div><div class="verse-sheet"><div class="sheet-top"><span>WELCOME TO CADENCE</span><span>VERSE 1</span></div><div class="verse lyrics" id="hero-verse"><p><span class="line-number" aria-hidden="true">01</span>I <mark class="cyan">sit</mark> with this, <mark class="cyan">pick</mark> at it, <mark class="orange">get</mark> <mark class="cyan">specific</mark> with the <mark class="cyan">rhythm</mark> and</p><p><span class="line-number" aria-hidden="true">02</span><mark class="cyan">Shift</mark> the <mark class="orange">stress</mark>, <mark class="cyan">trim</mark> <mark class="orange">excess</mark>, <mark class="cyan">give</mark> the <mark class="orange">sentence</mark> room to <mark class="pink">breathe</mark>,</p><p><span class="line-number" aria-hidden="true">03</span><mark class="violet">Write</mark> it then <mark class="violet">recite</mark> it, if I choke then I <mark class="violet">revise</mark> it,</p><p><span class="line-number" aria-hidden="true">04</span>Make it sound <mark class="violet">like</mark> I just <mark class="orange">said</mark> it, <mark class="pink">even</mark> if it took all <mark class="violet">night</mark>.</p></div><div class="signature"><a href="#rhyme-families">Loose rhyme matching ↓</a><div class="family-controls" role="group" aria-label="Follow a rhyme family" hidden><button type="button" data-family="cyan" data-description="sit, pick, specific, rhythm, shift, trim and give" aria-label="Follow cyan family: sit, pick, specific, rhythm, shift, trim and give" aria-pressed="false" style="--swatch:var(--cyan)"><i aria-hidden="true"></i></button><button type="button" data-family="orange" data-description="get, stress, excess, sentence and said" aria-label="Follow orange family: get, stress, excess, sentence and said" aria-pressed="false" style="--swatch:var(--orange)"><i aria-hidden="true"></i></button><button type="button" data-family="pink" data-description="breathe and even" aria-label="Follow pink family: breathe and even" aria-pressed="false" style="--swatch:var(--pink)"><i aria-hidden="true"></i></button><button type="button" data-family="violet" data-description="write, recite, revise, like and night" aria-label="Follow violet family: write, recite, revise, like and night" aria-pressed="false" style="--swatch:var(--violet)"><i aria-hidden="true"></i></button></div><span class="highlight-key" aria-label="Four rhyme families"><i></i><i></i><i></i><i></i></span></div><p class="family-hint" role="status" aria-live="polite" hidden>Pick a color to follow those rhymes through the verse.</p></div></section>
-<section class="hero hero-b only-b" id="product"><div class="showcase-heading"><div class="eyebrow">DESKTOP + ANDROID</div><h2>The app</h2></div><div class="product-scene"><div class="desktop"><a class="preview-image-link" href="./assets/cadence-1-8-theme-cadence-desktop.jpg" target="_blank" rel="noopener" aria-label="Open the desktop editor preview at full size"><img src="./assets/cadence-1-8-theme-cadence-desktop.jpg" width="1160" height="760" alt="The desktop editor shows the verse in rhyme colors, with song folders on the left." loading="lazy" decoding="async"></a><a class="preview-phone-link" href="./assets/cadence-1-8-theme-cadence-phone.jpg" target="_blank" rel="noopener" aria-label="Open the phone editor preview at full size"><img src="./assets/cadence-1-8-theme-cadence-phone.jpg" width="390" height="844" alt="The same verse in the phone editor, with the create button at the bottom." loading="lazy" decoding="async"></a></div><div class="phone"><img src="./assets/cadence-1-8-theme-cadence-phone.jpg" width="390" height="844" alt="The phone editor shows the same rhyme colors as the desktop editor." loading="lazy" decoding="async"></div></div></section>
 
-
-<section class="section demo-section" id="notes-demo"><div class="demo-intro"><h2>Notes</h2></div><p class="demo-kicker">Changes reset when you reload.</p><div class="sample-app" data-notes-app hidden><header class="sample-header"><div><span class="sample-mark" aria-hidden="true"><svg viewBox="0 0 29 32" aria-hidden="true"><path d="M3 12v8" stroke="#3ad8e6" stroke-width="3" stroke-linecap="round"/><path d="M9 8v16" stroke="#ff8a4c" stroke-width="3" stroke-linecap="round"/><path d="M15 3v26" stroke="#ff5d9e" stroke-width="3" stroke-linecap="round"/><path d="M21 8v16" stroke="#b08bff" stroke-width="3" stroke-linecap="round"/><path d="M27 12v8" stroke="#a6e84a" stroke-width="3" stroke-linecap="round"/></svg></span><strong>Notes</strong></div><button type="button" class="sample-action" data-new-note><span aria-hidden="true">+</span> New note</button></header><div class="sample-body" data-notes-panel></div><span class="sr-only" data-notes-status role="status" aria-live="polite"></span></div><figure class="demo-fallback"><img src="./assets/cadence-1-8-notes-library-desktop.jpg" width="1160" height="760" loading="lazy" alt="Sample notes in the Notes library"><figcaption>Turn on JavaScript to write a sample note.</figcaption></figure></section>
-<section class="section demo-section" id="themes-demo"><div class="demo-intro"><h2>Themes</h2></div><p class="demo-kicker">Changes reset when you reload.</p><div data-theme-app hidden><div class="demo-controls" role="group" aria-label="Theme"><button type="button" data-theme="cadence" aria-pressed="true"><i aria-hidden="true" style="--swatch:#9a9ca4"></i>Cadence</button><button type="button" data-theme="warm" aria-pressed="false"><i aria-hidden="true" style="--swatch:#d9b88d"></i>Warm studio</button><button type="button" data-theme="paper" aria-pressed="false"><i aria-hidden="true" style="--swatch:#f5eddb"></i>Paper</button></div><div class="sample-app theme-workspace"><header class="sample-header"><div><span class="sample-mark" aria-hidden="true"><svg viewBox="0 0 29 32" aria-hidden="true"><path d="M3 12v8" stroke="#3ad8e6" stroke-width="3" stroke-linecap="round"/><path d="M9 8v16" stroke="#ff8a4c" stroke-width="3" stroke-linecap="round"/><path d="M15 3v26" stroke="#ff5d9e" stroke-width="3" stroke-linecap="round"/><path d="M21 8v16" stroke="#b08bff" stroke-width="3" stroke-linecap="round"/><path d="M27 12v8" stroke="#a6e84a" stroke-width="3" stroke-linecap="round"/></svg></span><strong>Welcome to Cadence</strong></div></header><div class="theme-toolbar"><label>Font <select data-theme-font><option value="newsreader">Newsreader</option><option value="grotesk">Space Grotesk</option><option value="mono">Monospace</option></select></label><label>Rhyme palette <select data-rhyme-palette><option value="cadence">Cadence</option><optgroup label="Colorblind-friendly"><option value="protanopia">Protanopia</option><option value="deuteranopia">Deuteranopia</option><option value="tritanopia">Tritanopia</option></optgroup></select></label><label><input type="checkbox" data-rhyme-colors checked> Rhyme colors</label><label><input type="checkbox" data-rhyme-patterns> Patterns</label></div><div class="theme-writing"><p class="sample-eyebrow">VERSE 1 · LOOSE MATCHING</p><div class="verse" data-theme-verse></div></div><span class="sr-only" data-theme-status role="status" aria-live="polite"></span></div></div><figure class="demo-fallback"><img src="./assets/cadence-1-8-theme-cadence-desktop.jpg" width="1160" height="760" loading="lazy" alt="The example verse in the default Cadence theme"><figcaption>Turn on JavaScript to try the themes.</figcaption></figure></section>
-<section class="section only-b" id="mobile"><div class="feature-band"><div><h2>Sync</h2><p>Sync songs and notes between your computer and phone with Google Drive.</p><p>If you edit the same song on both devices, Cadence shows you both copies so you can choose what to keep. The rest of your writing keeps syncing while you decide.</p><p class="fine">Download the Android app here. It’s not on Google Play yet.</p></div><figure class="app-capture sync-capture"><a class="app-capture-link" href="./assets/cadence-1-8-sync.png" target="_blank" rel="noopener"><img src="./assets/cadence-1-8-sync.png" width="1442" height="932" alt="The Sync screen shows that automatic sync is paused." loading="lazy" decoding="async"></a><figcaption>In this example, changing the vault folder paused automatic sync.</figcaption></figure></div></section>
-<section class="section demo-section" id="rhyme-families">
-<div class="demo-intro"><h2>Rhyme highlights</h2><p>Select a highlighted word to change its rhyme family.</p></div>
-<p class="demo-kicker">Changes reset when you reload.</p>
-<div class="sample-app rhyme-demo" data-rhyme-demo hidden>
-<div class="sample-header"><div><strong>Welcome to Cadence</strong></div></div>
-<div class="rhyme-workspace"><div class="rhyme-writing"><p class="rhyme-section-label">Verse 1</p><div data-rhyme-verse></div></div><div data-rhyme-dock>
-<aside id="rhyme-correction-panel" class="rhyme-panel" data-rhyme-panel aria-labelledby="rhyme-selected-title">
-<div class="rhyme-panel-heading"><h3 id="rhyme-selected-title" data-selected-word>stress</h3><span data-selected-family></span></div>
-<p class="rhyme-members" data-family-members></p>
-<p class="rhyme-control-label">Move this word to a family</p><div class="rhyme-family-choices" data-family-choices></div>
-<button type="button" class="rhyme-exclude" data-exclude>Not a rhyme</button>
-
-</aside></div></div>
-<div class="rhyme-tools"><span data-rhyme-count></span><div><button type="button" data-rhyme-undo disabled>Undo</button><button type="button" data-rhyme-reset disabled>Reset sample</button></div></div>
-<span class="sr-only" role="status" aria-live="polite" data-rhyme-status></span>
+<section class="hero" aria-labelledby="hero-title">
+<h1 class="hero-title" id="hero-title"><span class="rise">See your</span> <span class="rise d1"><span class="paint">rhyme</span></span> <span class="rise d2">schemes</span></h1>
+<p class="hero-intro rise d2">Cadence shows your rhymes in color as you write, and keeps your songs and loose lines in one place.</p>
+<div class="hero-actions rise d3">
+<a class="btn btn-ink btn-large for-desktop" data-download="windows" href="https://github.com/Insider-Trading/cadence-site/releases/download/v1.10.0/Cadence_1.10.0_x64-setup.exe">Download for Windows</a>
+<a class="btn btn-raised btn-large for-desktop" href="#downloads">Get the Android app</a>
+<a class="btn btn-ink btn-large for-phone" data-download="android" href="https://github.com/Insider-Trading/cadence-site/releases/download/v1.10.0/cadence-v1.10.0-android.apk">Download for Android</a>
+<a class="btn btn-raised btn-large for-phone" href="#downloads">Windows and Linux</a>
 </div>
-<div class="rhyme-static" data-rhyme-fallback><p>Cadence found four rhyme families in the opening verse, covering <span data-density>76</span>% of its words. Select a word to move it to another family, or choose “Not a rhyme” to remove its highlight.</p><p>Turn on JavaScript to try corrections here.</p></div>
-<p class="rhyme-support">Rhymes can fall in the middle of a line, too. <span class="cyan">pressure · session · lesson</span><span class="orange">flow · glow · show</span></p>
-</section><section class="section" id="studio"><h2>Writing tools</h2><div class="capabilities"><article><h3>Rhyme Lab</h3><p>Enter a word or phrase. For a phrase like “crazy broke,” you can pick a rhyme for each part.</p></article><article><h3>Notes and Board</h3><p>Keep a loose line in Notes, link a note to a song, or move cards around on a Board.</p></article><article><h3>Share Studio</h3><p>Pick the lines you want to share and choose a background. You can keep the rhyme colors, add a logo, or print a lyric sheet. For rehearsal, open the teleprompter.</p><div class="verse"><p style="font-size:23px"><mark class="violet">Write</mark> it then <mark class="violet">recite</mark> it then <mark class="violet">revise</mark> it</p></div></article></div></section>
-<div class="studio-previews"><figure class="app-capture lab-capture"><a class="app-capture-link" href="./assets/cadence-1-8-rhyme-lab.png" target="_blank" rel="noopener"><img src="./assets/cadence-1-8-rhyme-lab.png" width="1440" height="1000" alt="Rhyme Lab results for “crazy broke,” with maybe and smoke selected." loading="lazy" decoding="async"></a><figcaption>Here, Maybe rhymes with the first part of “crazy broke” and Smoke with the second. The offline dictionary also suggests baby and wavy.</figcaption></figure><figure class="app-capture share-capture"><a class="app-capture-link" href="./assets/cadence-1-8-share-studio.png" target="_blank" rel="noopener"><img src="./assets/cadence-1-8-share-studio.png" width="1440" height="1000" alt="A portrait lyric card with the example verse in its original rhyme colors." loading="lazy" decoding="async"></a><figcaption>Save your lyric card as an image or copy it straight to the clipboard.</figcaption></figure></div><section class="section guide-section" id="guide"><div><h2>Getting started</h2><p>Open the example song, or start a new one. Cadence saves as you write. You can replay the tour in Settings.</p><p>Open Overview to compare line lengths or find a word you keep repeating. Choose a result to jump to that lyric. Turn on Syllables to see a syllable count for each word on your current line. Cadence shows suggested breaks where it knows them.</p><p>To practice a verse, open the song's BPM control. Tap along to set the tempo, then start the metronome. The volume control adjusts the click.</p><p>You can write without an account and set up online backup later.</p></div><div class="guide-answers">
-<details open><summary>Where is my writing saved?</summary><div><p>Cadence saves your writing and its history on this device. To take your text to another app, export it as Markdown. On desktop, your Markdown folder also holds a readable copy of your vault.</p><p>Google Drive syncs your writing. Each device keeps its own version history. Before uninstalling on Android, export a complete backup so you can recover both.</p></div></details>
-<details id="drive-guide"><summary>How do I connect Google Drive?</summary><div><ol><li>Open Settings, then Sync.</li><li>Choose Google Drive, then Continue with Google. Use the same Google account on each device.</li><li>If Drive already has a vault, review the changes Cadence proposes before you apply them.</li><li>Choose how often to sync. To see what changed on another device, choose Download changes.</li></ol><p>Google Drive is the only way to sync now. GitHub backup ended in 1.9.6. If your vault used it, open Settings, then Sync, and choose Move to Google Drive or Export Markdown. Your GitHub repository stays as it is. Drive needs an internet connection. You can still write and look up rhymes offline.</p></div></details>
-<details id="upgrade-guide"><summary>How do I update to 1.9.6?</summary><div><p>1.9.6 changes how your vault is stored, so the order matters.</p><ol><li>Export a complete backup on each device.</li><li>If you still back up to GitHub, open Settings, then Sync, and choose Move to Google Drive before you update. If you already updated, Cadence walks you through it.</li><li>Update every device to 1.9.6. Do not uninstall first.</li><li>If a device can't update, like a Mac on 1.9.0 or a phone you don't use anymore, let it finish syncing or export from it first.</li><li>On one device, open Settings, then Sync, and choose Upgrade vault. It lists your devices with the version each one last synced with. Upgrade only when none says Update this device first. The list can miss a device, so check each one yourself too.</li><li>Press Upgrade vault in the dialog. Cadence saves a full backup on the device and a dated copy of your Drive file first.</li></ol><p>After you upgrade, when you settle a song in Sync review, your other devices take that choice too, unless the song changed again. Cadence never upgrades the vault on its own. Until you upgrade, 1.9.6 still syncs with devices on 1.9.5. After the upgrade, a device on 1.9.5 stops syncing before it changes anything and keeps its edits until you update it. Older versions, like 1.9.0 on a Mac, stop syncing too.</p><p>You can't undo the upgrade. Cadence keeps the backup and the Drive copy it made first.</p></div></details>
-<details><summary>What if I edit the same song on both devices?</summary><div><p>Cadence holds that song and keeps syncing your other writing. Read both versions, then choose which one to keep. You can keep both when that option appears. Cadence saves a recovery copy before it applies your choice.</p><p>If you edit while the review is open, Cadence may ask you to compare the newer copies before you continue.</p></div></details>
-<details><summary>How do I install or update on Android?</summary><div><p>Download the signed APK below and open it. If Android asks, allow your browser or file manager to install it.</p><p>Install updates over the app you already have. Do not uninstall first. If Android refuses to update an old test build, it may have a different signing key. Before replacing it, export a complete backup and check your writing on another device. Uninstalling can erase your local writing and history. Drive sync leaves history on the device.</p><p>Starting with 1.9.5, Cadence can update itself on Android. If you're still on 1.9.0, install the APK below by hand over it once. After that, Cadence asks before it installs anything. You can also check for updates in Settings, under Help &amp; about.</p><p>Cadence is not on Google Play yet.</p></div></details>
-<details><summary>Why might Windows show an unknown-publisher warning?</summary><div><p>I don't have a Windows Authenticode certificate for Cadence yet. Windows can show that warning even when the updater signature and download checksum are valid.</p><p>Download from the official release below. If the file came from somewhere else or its checksum differs from the published one, stop before installing.</p></div></details>
-</div></section><section class="section download-section" id="downloads"><div class="section-heading"><div><h2>Downloads</h2></div><p>Cadence 1.9.6 is available for Windows, Linux and Android. I dropped macOS because I don't have a Mac to test on. Cadence 1.9.0 for Mac keeps working, but it can't sync once your vault is upgraded in 1.9.6.</p></div><div class="download-grid"><article><span class="eyebrow">Windows · 1.9.6</span><h3>Desktop installer</h3><p>Run the setup EXE to install Cadence on your PC. Cadence saves your writing locally. You can turn on online backup in Settings.</p><a class="primary" data-download="windows" href="https://github.com/Insider-Trading/cadence-site/releases/download/v1.9.6/Cadence_1.9.6_x64-setup.exe">Download for Windows <span aria-hidden="true">↓</span></a><a class="textlink" href="https://github.com/Insider-Trading/cadence-site/releases/tag/v1.9.6">Portable and Linux ↗</a></article><article><span class="eyebrow">Android · 1.9.6</span><h3>Direct APK</h3><p>Install the APK to write offline on your phone or tablet. Use Google Drive if you want to sync with your computer.</p><a class="primary" data-download="android" href="https://github.com/Insider-Trading/cadence-site/releases/download/v1.9.6/cadence-v1.9.6-android.apk">Download for Android <span aria-hidden="true">↓</span></a><a class="textlink" href="#guide">Read the setup guide ↑</a></article></div><div class="download-footer"><p>Export a complete backup before updating. Update every device before you choose Upgrade vault. Keep that backup until you’ve checked your songs, notes and version history.</p><a href="https://github.com/Insider-Trading/cadence-site/releases/download/v1.9.6/SHA256SUMS.txt">Desktop checksums</a><a href="https://github.com/Insider-Trading/cadence-site/releases/download/v1.9.6/SHA256SUMS.txt">Android checksums</a><a href="https://github.com/Insider-Trading/cadence-site/releases">All releases</a></div></section>
-</main><footer><span>Cadence, by INSIDER.</span><div><a href="#guide">Help &amp; setup</a><a href="https://github.com/Insider-Trading/cadence-site/releases">Release notes</a><span>© 2026</span><button class="motion-toggle" data-motion-toggle type="button" hidden>Pause animation</button></div></footer></div>
+<p class="hero-fine rise d3">Free and offline. No subscription, and no AI.</p>
+<figure class="verse-card">
+<figcaption><span>Welcome to Cadence, verse 1</span><span>4 rhyme families</span></figcaption>
+<div class="verse" id="hero-verse">
+<p>I <mark class="c">sit</mark> with this, <mark class="c">pick</mark> at it, <mark class="o">get</mark> <mark class="c">specific</mark> with the <mark class="c">rhythm</mark> and</p>
+<p><mark class="c">Shift</mark> the <mark class="o">stress</mark>, <mark class="c">trim</mark> <mark class="o">excess</mark>, <mark class="c">give</mark> the <mark class="o">sentence</mark> room to <mark class="p">breathe</mark>,</p>
+<p><mark class="v">Write</mark> it then <mark class="v">recite</mark> it, if I choke then I <mark class="v">revise</mark> it,</p>
+<p>Make it sound <mark class="v">like</mark> I just <mark class="o">said</mark> it, <mark class="p">even</mark> if it took all <mark class="v">night</mark>.</p>
+</div>
+</figure>
+</section>
 
-<script src="./script.js?v=atmosphere-1" defer></script><script src="./demos.js?v=1-9-copy" defer></script><script src="./notes-demo.js?v=1-9-copy" defer></script><script type="module" src="./theme-demo.js?v=1-9-copy"></script><script type="module" src="./rhyme-demo.js?v=1-9-copy"></script></body></html>
+<section class="film" id="film" aria-labelledby="film-title" data-release-slot="1.10">
+<div class="app-head">
+<h2 class="title-lg" id="film-title">Watch a song rewind</h2>
+<p class="field-body" id="film-text">This song is finished. The video goes back through its recording, its cover and its first four lines to a blank page, then writes it again. It's 37 seconds long and has music.</p>
+</div>
+<div class="film-frame" data-film>
+<video src="./assets/cadence-1-10-rewind.mp4" poster="./assets/cadence-1-10-rewind-poster.jpg" width="1920" height="1080" controls playsinline preload="none" aria-labelledby="film-title" aria-describedby="film-text"></video>
+<button class="btn btn-large film-play" type="button" data-film-play hidden><svg width="14" height="16" viewBox="0 0 14 16" aria-hidden="true"><path d="M2 1.5v13l11-6.5z"/></svg>Play video</button>
+</div>
+<p class="field-body" role="status" data-film-error></p>
+</section>
+
+<section class="editor" id="features" aria-labelledby="editor-title">
+<h2 class="title-md" id="editor-title">In the editor</h2>
+<ul class="editor-list">
+<li><h3>Rhyme colors</h3><p>Words that share a sound get the same color as you type, even in the middle of a line. If Cadence gets one wrong, select the word and move it to another family, or mark it as not a rhyme.</p></li>
+<li><h3>Overview</h3><p>Compare line lengths, or spot a word you keep repeating. Pick a result to jump to that line.</p></li>
+<li><h3>Syllables</h3><p>See a syllable count beside each line. Click or tap a count to see how many syllables each word has. For words Cadence knows, it also shows where they break.</p></li>
+<li><h3>Tempo</h3><p>Set the song's BPM by tapping along, then practice the verse with the metronome.</p></li>
+<li><h3>Themes and fonts</h3><p>Pick a theme, a lyric font and rhyme colors. There are colorblind-friendly palettes, and patterns can mark rhymes without color. Allo is the newest lyric font.</p></li>
+</ul>
+</section>
+
+<section class="field field-cyan app" id="product" aria-labelledby="app-title">
+<div class="app-head">
+<div class="field-text">
+<p class="eyebrow">The app</p>
+<h2 class="title-lg" id="app-title">Desktop and Android</h2>
+</div>
+<p class="field-body">Cadence runs on Windows, Linux and Android. Sync with Google Drive to keep the same songs and notes on your computer and phone, and export Markdown whenever you want a copy outside the app. You don't need a Cadence account.</p>
+</div>
+<div class="app-shots" id="mobile">
+<img class="app-desktop" src="./assets/cadence-1-10-editor-desktop.jpg" width="1160" height="760" alt="The desktop editor with the opening verse in rhyme colors and song folders on the left." loading="lazy" decoding="async">
+<img class="app-phone" src="./assets/cadence-1-10-editor-phone.jpg" width="390" height="844" alt="The same verse in the Android editor." loading="lazy" decoding="async">
+</div>
+</section>
+
+<section class="field field-orange poster poster-right" id="rhyme-lab" aria-labelledby="lab-title">
+<div class="field-text">
+<p class="eyebrow">Rhymes for any word or phrase</p>
+<h2 class="title-lg" id="lab-title">Rhyme Lab</h2>
+<p class="field-body">Type a word or a phrase. With a phrase like "crazy broke," you can pick a rhyme for each word. Cadence searches its offline dictionary first, and an optional online search can add more.</p>
+</div>
+<img class="poster-shot" src="./assets/cadence-1-10-rhyme-lab.jpg" width="1440" height="1000" alt="Rhyme Lab results for &quot;crazy broke,&quot; with maybe and smoke selected." loading="lazy" decoding="async">
+</section>
+
+<section class="field field-pink poster poster-left" id="notes" aria-labelledby="notes-title">
+<div class="field-text">
+<p class="eyebrow">For the stuff that isn't a song yet</p>
+<h2 class="title-lg" id="notes-title">Notes</h2>
+<p class="field-body">Keep loose lines and session plans here. Tag them and link them to the songs they belong to.</p>
+</div>
+<picture class="poster-shot">
+<source media="(max-width: 767px)" srcset="./assets/cadence-1-10-notes-phone.jpg" width="390" height="844">
+<img src="./assets/cadence-1-10-notes-desktop.jpg" width="1160" height="760" alt="Sample notes as cards in the Notes library." loading="lazy" decoding="async">
+</picture>
+</section>
+
+<section class="field field-lime poster poster-right" id="studio" aria-labelledby="studio-title">
+<div class="field-text">
+<p class="eyebrow">For posting and rehearsing</p>
+<h2 class="title-lg" id="studio-title">Share Studio</h2>
+<p class="field-body">Turn a song, or just a few lines, into an image to post, a lyric sheet to print or a teleprompter for rehearsal. The rhyme colors come along if you want them.</p>
+</div>
+<img class="poster-shot" src="./assets/cadence-1-10-share-studio.jpg" width="1440" height="1000" alt="A lyric card of the opening verse in Share Studio, with its rhyme colors." loading="lazy" decoding="async">
+</section>
+
+<section class="field field-violet release" id="new" aria-labelledby="new-title" data-release-slot="1.10">
+<div class="field-text">
+<p class="eyebrow">New in 1.10</p>
+<h2 class="title-lg" id="new-title">Artwork and recordings</h2>
+<p class="field-body">Add cover art and recordings to any song or note. A new take never replaces an old one, and you can mark the one you're keeping as Final.</p>
+<p class="field-body">They work offline. Once you upgrade your vault, Google Drive syncs them between your computer and phone.</p>
+<a class="text-link" href="https://github.com/Insider-Trading/cadence-site/releases/tag/v1.10.0" data-release-slot="1.10">Read the 1.10 release notes</a>
+</div>
+<figure class="takes" data-takes>
+<figcaption class="takes-head">
+<span class="takes-art" aria-hidden="true"><svg class="mark-logo" width="44" height="48" viewBox="0 0 29 32"><path d="M3 12v8" stroke="#3ad8e6"/><path d="M9 8v16" stroke="#ff8a4c"/><path d="M15 3v26" stroke="#ff5d9e"/><path d="M21 8v16" stroke="#b08bff"/><path d="M27 12v8" stroke="#a6e84a"/></svg></span>
+<span class="takes-song"><span class="takes-name">Welcome to Cadence</span><span class="takes-meta">Cover art and 3 recordings</span></span>
+</figcaption>
+<div class="take"><span class="take-play" aria-hidden="true"><svg width="14" height="16" viewBox="0 0 14 16"><path d="M2 1.5v13l11-6.5z"/></svg></span><span class="take-label"><span class="take-name">Take 1</span><span class="take-note">Rough</span></span><span class="wave" aria-hidden="true"><i style="--h:0.35;--i:0"></i><i style="--h:0.60;--i:1"></i><i style="--h:0.65;--i:2"></i><i style="--h:0.41;--i:3"></i><i style="--h:0.06;--i:4"></i><i style="--h:0.57;--i:5"></i><i style="--h:0.91;--i:6"></i><i style="--h:0.94;--i:7"></i><i style="--h:0.66;--i:8"></i><i style="--h:0.24;--i:9"></i><i style="--h:0.12;--i:10"></i><i style="--h:0.27;--i:11"></i><i style="--h:0.19;--i:12"></i><i style="--h:0.02;--i:13"></i><i style="--h:0.15;--i:14"></i><i style="--h:0.07;--i:15"></i><i style="--h:0.22;--i:16"></i><i style="--h:0.60;--i:17"></i><i style="--h:0.87;--i:18"></i><i style="--h:0.86;--i:19"></i><i style="--h:0.53;--i:20"></i><i style="--h:0.02;--i:21"></i><i style="--h:0.48;--i:22"></i><i style="--h:0.75;--i:23"></i><i style="--h:0.73;--i:24"></i><i style="--h:0.46;--i:25"></i><i style="--h:0.15;--i:26"></i><i style="--h:0.03;--i:27"></i><i style="--h:0.02;--i:28"></i><i style="--h:0.22;--i:29"></i><i style="--h:0.42;--i:30"></i><i style="--h:0.44;--i:31"></i><i style="--h:0.19;--i:32"></i><i style="--h:0.26;--i:33"></i><i style="--h:0.72;--i:34"></i><i style="--h:0.98;--i:35"></i><i style="--h:0.92;--i:36"></i><i style="--h:0.56;--i:37"></i><i style="--h:0.08;--i:38"></i><i style="--h:0.32;--i:39"></i><i style="--h:0.47;--i:40"></i><i style="--h:0.38;--i:41"></i><i style="--h:0.15;--i:42"></i><i style="--h:0.02;--i:43"></i><i style="--h:0.02;--i:44"></i><i style="--h:0.25;--i:45"></i><i style="--h:0.57;--i:46"></i><i style="--h:0.76;--i:47"></i><i style="--h:0.68;--i:48"></i><i style="--h:0.31;--i:49"></i><i style="--h:0.22;--i:50"></i><i style="--h:0.69;--i:51"></i><i style="--h:0.91;--i:52"></i><i style="--h:0.81;--i:53"></i><i style="--h:0.47;--i:54"></i><i style="--h:0.09;--i:55"></i><i style="--h:0.14;--i:56"></i><i style="--h:0.13;--i:57"></i><i style="--h:0.04;--i:58"></i><i style="--h:0.22;--i:59"></i><i style="--h:0.24;--i:60"></i><i style="--h:0.00;--i:61"></i><i style="--h:0.40;--i:62"></i><i style="--h:0.79;--i:63"></i><i style="--h:0.96;--i:64"></i><i style="--h:0.81;--i:65"></i></span><span class="take-time">0:48</span></div>
+<div class="take"><span class="take-play" aria-hidden="true"><svg width="14" height="16" viewBox="0 0 14 16"><path d="M2 1.5v13l11-6.5z"/></svg></span><span class="take-label"><span class="take-name">Take 2</span><span class="take-note">Slower tempo</span></span><span class="wave" aria-hidden="true"><i style="--h:0.59;--i:0"></i><i style="--h:0.27;--i:1"></i><i style="--h:0.01;--i:2"></i><i style="--h:0.04;--i:3"></i><i style="--h:0.11;--i:4"></i><i style="--h:0.33;--i:5"></i><i style="--h:0.43;--i:6"></i><i style="--h:0.29;--i:7"></i><i style="--h:0.10;--i:8"></i><i style="--h:0.57;--i:9"></i><i style="--h:0.92;--i:10"></i><i style="--h:0.98;--i:11"></i><i style="--h:0.71;--i:12"></i><i style="--h:0.24;--i:13"></i><i style="--h:0.22;--i:14"></i><i style="--h:0.48;--i:15"></i><i style="--h:0.47;--i:16"></i><i style="--h:0.26;--i:17"></i><i style="--h:0.05;--i:18"></i><i style="--h:0.02;--i:19"></i><i style="--h:0.14;--i:20"></i><i style="--h:0.44;--i:21"></i><i style="--h:0.69;--i:22"></i><i style="--h:0.72;--i:23"></i><i style="--h:0.45;--i:24"></i><i style="--h:0.04;--i:25"></i><i style="--h:0.56;--i:26"></i><i style="--h:0.88;--i:27"></i><i style="--h:0.89;--i:28"></i><i style="--h:0.62;--i:29"></i><i style="--h:0.22;--i:30"></i><i style="--h:0.09;--i:31"></i><i style="--h:0.19;--i:32"></i><i style="--h:0.06;--i:33"></i><i style="--h:0.14;--i:34"></i><i style="--h:0.23;--i:35"></i><i style="--h:0.10;--i:36"></i><i style="--h:0.25;--i:37"></i><i style="--h:0.66;--i:38"></i><i style="--h:0.92;--i:39"></i><i style="--h:0.89;--i:40"></i><i style="--h:0.55;--i:41"></i><i style="--h:0.03;--i:42"></i><i style="--h:0.44;--i:43"></i><i style="--h:0.68;--i:44"></i><i style="--h:0.63;--i:45"></i><i style="--h:0.38;--i:46"></i><i style="--h:0.11;--i:47"></i><i style="--h:0.01;--i:48"></i><i style="--h:0.10;--i:49"></i><i style="--h:0.33;--i:50"></i><i style="--h:0.53;--i:51"></i><i style="--h:0.51;--i:52"></i><i style="--h:0.22;--i:53"></i><i style="--h:0.26;--i:54"></i><i style="--h:0.73;--i:55"></i><i style="--h:0.98;--i:56"></i><i style="--h:0.90;--i:57"></i><i style="--h:0.54;--i:58"></i><i style="--h:0.08;--i:59"></i><i style="--h:0.27;--i:60"></i><i style="--h:0.38;--i:61"></i><i style="--h:0.26;--i:62"></i><i style="--h:0.04;--i:63"></i><i style="--h:0.08;--i:64"></i><i style="--h:0.02;--i:65"></i></span><span class="take-time">0:52</span></div>
+<div class="take take-final"><span class="take-play" aria-hidden="true"><svg width="14" height="16" viewBox="0 0 14 16"><path d="M2 1.5v13l11-6.5z"/></svg></span><span class="take-label"><span class="take-name">Take 3</span><span class="take-note">Final</span></span><span class="wave" aria-hidden="true"><i style="--h:0.14;--i:0"></i><i style="--h:0.40;--i:1"></i><i style="--h:0.81;--i:2"></i><i style="--h:0.94;--i:3"></i><i style="--h:0.75;--i:4"></i><i style="--h:0.37;--i:5"></i><i style="--h:0.01;--i:6"></i><i style="--h:0.20;--i:7"></i><i style="--h:0.16;--i:8"></i><i style="--h:0.04;--i:9"></i><i style="--h:0.19;--i:10"></i><i style="--h:0.16;--i:11"></i><i style="--h:0.11;--i:12"></i><i style="--h:0.51;--i:13"></i><i style="--h:0.85;--i:14"></i><i style="--h:0.93;--i:15"></i><i style="--h:0.69;--i:16"></i><i style="--h:0.21;--i:17"></i><i style="--h:0.31;--i:18"></i><i style="--h:0.65;--i:19"></i><i style="--h:0.71;--i:20"></i><i style="--h:0.51;--i:21"></i><i style="--h:0.21;--i:22"></i><i style="--h:0.01;--i:23"></i><i style="--h:0.02;--i:24"></i><i style="--h:0.22;--i:25"></i><i style="--h:0.45;--i:26"></i><i style="--h:0.53;--i:27"></i><i style="--h:0.34;--i:28"></i><i style="--h:0.09;--i:29"></i><i style="--h:0.58;--i:30"></i><i style="--h:0.93;--i:31"></i><i style="--h:0.97;--i:32"></i><i style="--h:0.70;--i:33"></i><i style="--h:0.24;--i:34"></i><i style="--h:0.18;--i:35"></i><i style="--h:0.39;--i:36"></i><i style="--h:0.35;--i:37"></i><i style="--h:0.15;--i:38"></i><i style="--h:0.03;--i:39"></i><i style="--h:0.03;--i:40"></i><i style="--h:0.18;--i:41"></i><i style="--h:0.52;--i:42"></i><i style="--h:0.78;--i:43"></i><i style="--h:0.78;--i:44"></i><i style="--h:0.48;--i:45"></i><i style="--h:0.03;--i:46"></i><i style="--h:0.54;--i:47"></i><i style="--h:0.84;--i:48"></i><i style="--h:0.83;--i:49"></i><i style="--h:0.56;--i:50"></i><i style="--h:0.19;--i:51"></i><i style="--h:0.06;--i:52"></i><i style="--h:0.10;--i:53"></i><i style="--h:0.06;--i:54"></i><i style="--h:0.26;--i:55"></i><i style="--h:0.32;--i:56"></i><i style="--h:0.13;--i:57"></i><i style="--h:0.26;--i:58"></i><i style="--h:0.70;--i:59"></i><i style="--h:0.96;--i:60"></i><i style="--h:0.91;--i:61"></i><i style="--h:0.56;--i:62"></i><i style="--h:0.05;--i:63"></i><i style="--h:0.40;--i:64"></i><i style="--h:0.60;--i:65"></i></span><span class="take-time">0:51</span></div>
+</figure>
+</section>
+
+<section class="field field-cyan newlook" id="home-shelf" aria-labelledby="newlook-title" data-release-slot="1.10">
+<div class="app-head">
+<div class="field-text">
+<p class="eyebrow">Also new in 1.10</p>
+<h2 class="title-lg" id="newlook-title">Home and the Shelf</h2>
+</div>
+<p class="field-body">I redrew most of the app for 1.10. There's a new first screen on computers and tablets, and your finished songs have a place of their own.</p>
+</div>
+<div class="newlook-pair">
+<div class="newlook-item">
+<h3>Home</h3>
+<p class="field-body">Pick up the Active song you worked on last, right at the line you stopped at. Your other Active songs, your week and your loose ideas are beside it.</p>
+<img src="./assets/cadence-1-10-home-desktop.jpg" width="1160" height="763" alt="Home, with Welcome to Cadence ready to pick up at line 4, three Active songs, this week and loose ideas." loading="lazy" decoding="async">
+</div>
+<div class="newlook-item">
+<h3>The Shelf</h3>
+<p class="field-body">Mark a song as finished and it goes on the Shelf, with its cover, lyrics and Final recording. On a phone, the Shelf is at the top of your Library.</p>
+<picture>
+<source media="(max-width: 767px)" srcset="./assets/cadence-1-10-shelf-phone.jpg" width="390" height="844">
+<img src="./assets/cadence-1-10-shelf-desktop.jpg" width="1160" height="763" alt="The Shelf, with finished songs as covers in rows by album." loading="lazy" decoding="async">
+</picture>
+</div>
+</div>
+</section>
+
+<section class="guide" id="guide" aria-labelledby="guide-title">
+<h2 class="title-md" id="guide-title">Getting started</h2>
+<p class="guide-text">Open the example song, or start a new one. Cadence saves as you write, and you can replay the tour from Settings. You can write without an account and set up Google Drive later.</p>
+</section>
+
+<section class="help" id="help" aria-labelledby="help-title">
+<h2 class="title-md" id="help-title">Help</h2>
+<div class="answers">
+<details open>
+<summary>Where is my writing saved?</summary>
+<div class="answer">
+<p>Cadence saves your writing and its version history on your device. To use your text in another app, export it as Markdown. Google Drive syncs your writing between devices, but version history stays on each device. Before you uninstall on Android, export a complete backup so you don't lose that history.</p>
+</div>
+</details>
+<details id="drive-guide">
+<summary>How do I connect Google Drive?</summary>
+<div class="answer">
+<ol>
+<li>Open Settings, then Saving and sync.</li>
+<li>Choose Set up backup, then Google Drive, and sign in with Google. Use the same Google account on each device.</li>
+<li>If Drive already has a vault, review the changes Cadence proposes before you apply them.</li>
+<li>Choose how often to sync under Auto-sync. To bring in changes from another device without uploading, open the menu beside Sync now and choose Download changes.</li>
+</ol>
+<p>Drive needs an internet connection. You can still write and look up rhymes offline.</p>
+</div>
+</details>
+
+<details data-release-slot="1.10">
+<summary>Where are my cover art and recordings kept?</summary>
+<div class="answer">
+<p>They stay on the device you added them on, next to your writing, and they play offline. Once you upgrade your vault to 1.10, Google Drive syncs them between your computer and your phone. They use your Drive storage.</p>
+<p>Covers can be JPEG, PNG or WebP up to 25 MB. Recordings can be MP3, M4A, WAV, FLAC or OGG up to 200 MB each. Cadence doesn't record from the microphone. It keeps files you already have.</p>
+<p>On Linux, M4A recordings play in the .deb once you install the gstreamer1.0-libav and gstreamer1.0-plugins-bad packages. The AppImage can't play them, so use MP3 or WAV there.</p>
+<p>To keep a copy of everything, use Export vault in Settings, under Saving and sync. Once you have a cover or a recording, it saves one .tar file with your writing and your files. Markdown export leaves the files out.</p>
+</div>
+</details>
+<details id="upgrade-guide" data-release-slot="1.10">
+<summary>How do I update from 1.9.6?</summary>
+<div class="answer">
+<p>1.10 syncs with 1.9.6 until you upgrade your vault, so you don't have to update everything on the same day.</p>
+<ol>
+<li>On each device, export a backup with Export vault in Settings, under Backup &amp; history.</li>
+<li>Update every device to 1.10. Don't uninstall first. Then open Cadence on each one and let it sync once.</li>
+<li>When every device is on 1.10, open Settings, then Saving and sync, on one of them. Choose Upgrade vault. It lists your devices and the version each one last synced with. The list can miss a device that hasn't synced since 1.9.6, so check each one yourself. If it shows an old device you don't use anymore, press Not in use.</li>
+<li>Press Upgrade vault. Cadence saves a full backup on that device first. You only do this once, on one device. It's a new upgrade, so do it even if you upgraded your vault in 1.9.6.</li>
+</ol>
+<p>After the upgrade, a device still on 1.9.6 stops before it changes anything and keeps its edits. Update it and they sync. A phone that can't run 1.10 can't sync after the upgrade, so hold off if you still use one. There's no going back to 1.9.6 after the upgrade, but Cadence keeps the backup.</p>
+</div>
+</details>
+<details>
+<summary>What if I edit the same song on two devices?</summary>
+<div class="answer">
+<p>Cadence holds that song and keeps syncing the rest of your writing. It shows you both versions so you can choose which one to keep, or keep both when that option appears. It saves a recovery copy before applying your choice. If you keep editing while the comparison is open, Cadence may ask you to compare again with the newer text.</p>
+</div>
+</details>
+<details>
+<summary>How do I install or update on Android?</summary>
+<div class="answer">
+<p data-release-slot="1.10">Cadence 1.10 needs a 64-bit ARM phone or tablet. Most from the last several years are. An old 32-bit phone or an Intel Chromebook can stay on 1.9.6.</p>
+<p>Download the APK below and open it. If Android asks, let your browser or file manager install it. To update, install the new APK over the app you have. Don't uninstall first, because uninstalling erases the writing and history stored on the phone.</p>
+<p>If Android won't update an old test build, that build was signed with a different key: export a complete backup and check it on another device before you replace it. Cadence isn't on Google Play yet.</p>
+<p>Starting with 1.9.5, Cadence can update itself on Android. If you're still on 1.9.0, install the APK below by hand over it once. After that, Cadence asks before it installs anything. You can also check for updates in Settings, under About. On an older version, that page is called Help &amp; about.</p>
+</div>
+</details>
+<details>
+<summary>Why does Windows warn about an unknown publisher?</summary>
+<div class="answer">
+<p>I don't have a Windows code-signing certificate for Cadence yet, so Windows may show that warning even when the download is genuine. Only download from the release below. If you got the file somewhere else, or its checksum doesn't match the published one, don't install it.</p>
+</div>
+</details>
+</div>
+</section>
+
+<section class="downloads" id="downloads" aria-labelledby="downloads-title">
+<div class="downloads-text">
+<h2 class="title-xl" id="downloads-title">Get Cadence</h2>
+<p data-release-version="1.10.0">Version 1.10.0 for Windows, Linux and Android. Updates can change how Cadence stores your writing, so export a complete backup first. Then you can restore your songs, notes and history if something goes wrong.</p>
+</div>
+<div class="downloads-cards">
+<a class="card card-cream card-windows" data-download="windows" href="https://github.com/Insider-Trading/cadence-site/releases/download/v1.10.0/Cadence_1.10.0_x64-setup.exe"><span class="card-text"><span class="card-title">Windows</span><span class="card-meta">64-bit installer</span></span><svg class="card-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14M6 12l6 6 6-6M5 21h14"/></svg></a>
+<a class="card card-night card-android" data-download="android" href="https://github.com/Insider-Trading/cadence-site/releases/download/v1.10.0/cadence-v1.10.0-android.apk"><span class="card-text"><span class="card-title">Android</span><span class="card-meta">Signed APK, not on Google Play yet</span></span><svg class="card-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14M6 12l6 6 6-6M5 21h14"/></svg></a>
+<div class="downloads-links">
+<a class="nav-link" href="https://github.com/Insider-Trading/cadence-site/releases/tag/v1.10.0">Linux and portable</a>
+<a class="nav-link" href="https://github.com/Insider-Trading/cadence-site/releases/download/v1.10.0/SHA256SUMS.txt">Checksums</a>
+<a class="nav-link" href="https://github.com/Insider-Trading/cadence-site/releases">All releases</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+<p>Cadence is free, and nothing is ever paywalled.</p>
+<a class="btn btn-night btn-large kofi" href="https://ko-fi.com/insiderdev"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></svg>Support on Ko-fi</a>
+</footer>
+
+<script src="./script.js?v=refresh-2" defer></script>
+</body>
+</html>

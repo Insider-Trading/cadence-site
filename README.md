@@ -4,6 +4,12 @@ This public repository contains the static product site and public release asset
 
 The application source remains in a separate private repository. Changes pushed to main deploy through GitHub Pages.
 
-The 1.9.0 site draft updates the release label and download links. The getting-started guide covers Overview, Syllables and the metronome. Merge only after the owner approves publication and the public 1.9.0 assets have been independently verified. Keep the PR in draft until the release is public and HEAD requests succeed for its 1.9.0 download and release links.
+The site is one static page: `index.html`, `styles.css` and `script.js`, with no build step. The script only adds the phone menu, opens a help answer when its link is shared, puts a Play button on the video, and plays the 1.10 waveform once. The page reads and works the same without it.
 
-Run the content and contrast checks with `node --test tests/*.test.mjs`.
+## Checks
+
+- `node --test tests/*.test.mjs` checks the verse, download links, retired content, anchors, local files, footer, social image and color contrast.
+- `node tests/browser-check.mjs` renders the page at six sizes, with reduced motion and with JavaScript off. It needs Playwright and Chrome. Set `PLAYWRIGHT_MODULE` to Playwright's `index.mjs` if it isn't installed here. Screenshots go to `.superpowers/qa`.
+- `node scripts/render-social.mjs` rebuilds `assets/cadence-site-social.png` from the hero.
+
+Files in `assets/` are never removed, so old social cards and shared image links keep loading.
